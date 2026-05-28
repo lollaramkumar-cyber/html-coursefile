@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Document</title>
+</head>
+<body>
+    <header>
+</h1>This is header tag.</h1>
+    </header>
+    <main>
+        <dev>
+            This is not a inline tag but it is a container element of html.
+        </dev>
+        <span>
+            This block of container Elements in html contains inline space save storage.
+        </span>
+        <section>
+<p>This is first section.</p>
+        </section>
+ <section>
+<p>This is second section.</p>
+</section>
+
+    </main>
+    <footer>
+This is footer tag.
+    </footer>
+    
+</body>
+</html>

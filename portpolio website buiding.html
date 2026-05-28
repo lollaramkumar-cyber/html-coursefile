@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, sans-serif;
+        }
+
+        body{
+            background-color:#f4f4f4;
+            color:#333;
+            line-height:1.6;
+        }
+
+        /* Header */
+
+        header{
+            background-color:#1f2937;
+            padding:20px;
+            text-align:center;
+        }
+
+        header h1{
+            color:white;
+            margin-bottom:15px;
+        }
+
+        .button{
+            background-color:#2563eb;
+            color:white;
+            border:none;
+            padding:10px 18px;
+            margin:5px;
+            border-radius:5px;
+            cursor:pointer;
+            font-size:16px;
+            transition:0.3s;
+        }
+
+        .button:hover{
+            background-color:#1d4ed8;
+            transform:scale(1.05);
+        }
+
+        /* Main Content */
+
+        main{
+            width:90%;
+            max-width:900px;
+            margin:30px auto;
+        }
+
+        section{
+            background-color:white;
+            margin-bottom:25px;
+            padding:25px;
+            border-radius:10px;
+            box-shadow:0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        section h1{
+            color:#2563eb;
+            margin-bottom:15px;
+        }
+
+        section p{
+            margin-bottom:10px;
+        }
+
+        /* Skills */
+
+        ol{
+            padding-left:20px;
+        }
+
+        ol li{
+            margin-bottom:8px;
+        }
+
+        /* Projects */
+
+        ul{
+            padding-left:20px;
+        }
+
+        ul li{
+            margin-bottom:8px;
+        }
+
+        /* Form */
+
+        form{
+            margin-top:15px;
+        }
+
+        label{
+            font-weight:bold;
+        }
+
+        input[type="text"],
+        input[type="email"]{
+            width:100%;
+            padding:10px;
+            margin:8px 0 15px;
+            border:1px solid #ccc;
+            border-radius:5px;
+        }
+
+        input[type="radio"]{
+            margin-top:10px;
+            margin-right:5px;
+        }
+
+        .submit{
+            background-color:#16a34a;
+            color:white;
+            border:none;
+            padding:12px 20px;
+            border-radius:5px;
+            cursor:pointer;
+            font-size:16px;
+            margin-top:15px;
+        }
+
+        .submit:hover{
+            background-color:#15803d;
+        }
+
+        /* Footer */
+
+        footer{
+            background-color:#1f2937;
+            color:white;
+            text-align:center;
+            padding:15px;
+            margin-top:20px;
+        }
+
+        /* Responsive Design */
+
+        @media(max-width:768px){
+
+            header{
+                padding:15px;
+            }
+
+            .button{
+                display:block;
+                width:80%;
+                margin:10px auto;
+            }
+
+            section{
+                padding:18px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Welcome to my Portfolio</h1>
+
+        <a href="#about">
+            <button class="button">About</button>
+        </a>
+
+        <a href="#skills">
+            <button class="button">Skills</button>
+        </a>
+
+        <a href="#projects">
+            <button class="button">Projects</button>
+        </a>
+
+        <a href="#contact">
+            <button class="button">Contact</button>
+        </a>
+    </header>
+
+    <main>
+
+        <!-- About Section -->
+
+        <section id="about">
+
+            <h1>Ramkumar Raghu</h1>
+
+            <p>
+                I am a passionate web developer with a focus on front-end technologies.
+            </p>
+
+            <p>
+                I am currently pursuing my B.Tech in 
+                <em>Raghu Engineering College</em>.
+            </p>
+
+            <p>
+                I have learned Web Development from YouTube and online resources using VS Code.
+            </p>
+
+            <p>
+                You can check my projects and skills below.
+            </p>
+
+        </section>
+
+        <!-- Skills Section -->
+
+        <section id="skills">
+
+            <h1>My Skills</h1>
+
+            <ol>
+                <li>Python</li>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript Basics</li>
+            </ol>
+
+        </section>
+
+        <!-- Projects Section -->
+
+        <section id="projects">
+
+            <h1>My Projects</h1>
+
+            <p>Here are some of the projects I have worked on:</p>
+
+            <ul>
+                <li>Portfolio Website using HTML & CSS</li>
+                <li>Responsive Landing Page</li>
+                <li>Basic Calculator using JavaScript</li>
+            </ul>
+
+        </section>
+
+        <!-- Contact Section -->
+
+        <section id="contact">
+
+            <h1>Contact Me</h1>
+
+            <p>
+                Feel free to get in touch with me using the form below:
+            </p>
+
+            <form>
+
+                <label for="username">Name:</label>
+                <input type="text" id="username" placeholder="Enter your name">
+
+                <label for="useremail">Email:</label>
+                <input type="email" id="useremail" placeholder="Enter your email">
+
+                <strong>Choose your Gender:</strong><br><br>
+
+                <input type="radio" id="male" name="gender">
+                <label for="male">Male</label>
+
+                <input type="radio" id="female" name="gender">
+                <label for="female">Female</label>
+
+                <br><br>
+
+                <label for="bio">
+                    <strong>Bio (up to 200 characters):</strong>
+                </label>
+
+                <input type="text" id="bio" placeholder="Write something about yourself">
+
+                <button type="submit" class="submit">
+                    Submit
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2025 My Portfolio</p>
+    </footer>
+
+</body>
+
+</html>

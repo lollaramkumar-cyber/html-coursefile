@@ -1,0 +1,25 @@
+<html>
+<head>
+<style>
+h1{background-color:black;color:yellow}
+#h2{background-color:green;color:white}
+.h4{background-color:grey;color:white}
+*{color:red}
+h4,h2{background-color:blue;color:lightgreen}
+</style>
+</head>
+<body>
+<h1>code for 01 class selector</h1>
+
+<h1 id="h2">02)Id selectors</h1>
+
+<h1 class="h4">03)class selector</h1><br> 
+
+04)universal selector(applicable to all formats without tags)
+
+<h4>Class selector(Grouping selector)</h4>
+<h2>id selector(for grouping selector)</h2>
+say hiiii
+
+</body>
+</html>  
